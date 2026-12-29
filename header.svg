@@ -1,28 +1,14 @@
-<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#171512"/>
-      <stop offset="58%" stop-color="#433423"/>
-      <stop offset="100%" stop-color="#9A6C34"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D8B06A" stop-opacity=".12"/>
-      <stop offset="50%" stop-color="#D8B06A" stop-opacity=".65"/>
-      <stop offset="100%" stop-color="#D8B06A" stop-opacity=".12"/>
-    </linearGradient>
-  </defs>
-  <rect width="1000" height="260" fill="url(#bg)"/>
-  <g stroke="#D8B06A" stroke-width=".6" opacity=".15">
-    <path d="M0 52H1000M0 104H1000M0 156H1000M0 208H1000"/>
-    <path d="M200 0V260M400 0V260M600 0V260M800 0V260"/>
-  </g>
-  <circle cx="900" cy="46" r="160" fill="none" stroke="#D8B06A" opacity=".09"/>
-  <circle cx="900" cy="46" r="116" fill="none" stroke="#D8B06A" opacity=".12"/>
-  <circle cx="900" cy="46" r="72" fill="none" stroke="#D8B06A" opacity=".15"/>
-  <rect x="36" y="28" width="110" height="26" rx="3" fill="#D8B06A" fill-opacity=".12" stroke="#D8B06A" stroke-opacity=".45"/>
-  <text x="91" y="46" font-family="monospace" font-size="13" fill="#E7C78F" text-anchor="middle">@knyshk</text>
-  <text x="500" y="123" font-family="Georgia, serif" font-size="70" font-weight="400" fill="#FAF8F2" text-anchor="middle" letter-spacing="1">Kanishk Jain</text>
-  <rect x="340" y="139" width="320" height="1.5" rx="1" fill="url(#line)"/>
-  <text x="500" y="178" font-family="monospace" font-size="14" fill="#E6D0A8" text-anchor="middle" letter-spacing="1">COMPUTER SCIENCE &amp; AI · MULTI-AGENT SYSTEMS · FULL STACK</text>
-  <text x="500" y="213" font-family="monospace" font-size="10" fill="#C9B99A" text-anchor="middle" letter-spacing="2" opacity=".8">BUILDING INTELLIGENT SYSTEMS, FROM MODEL TO PRODUCT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Kanishk Jain, Computer Science and Artificial Intelligence">
+<rect width="1200" height="280" fill="#000"/>
+<g stroke="#fff" stroke-opacity=".12" fill="none">
+<path d="M0 56H1200M0 112H1200M0 168H1200M0 224H1200"/>
+<path d="M150 0V280M300 0V280M450 0V280M600 0V280M750 0V280M900 0V280M1050 0V280"/>
+<circle cx="1030" cy="135" r="190"/><circle cx="1030" cy="135" r="145"/><circle cx="1030" cy="135" r="100"/>
+</g>
+<rect x="54" y="40" width="112" height="28" rx="2" fill="none" stroke="#fff"/>
+<text x="110" y="59" fill="#fff" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="2">@KNYSHK</text>
+<text x="600" y="139" fill="#fff" text-anchor="middle" font-family="Georgia,serif" font-size="78" letter-spacing="-2">Kanishk Jain</text>
+<path d="M390 160H810" stroke="#fff" stroke-width="1"/>
+<text x="600" y="195" fill="#fff" text-anchor="middle" font-family="monospace" font-size="16" letter-spacing="3">COMPUTER SCIENCE &amp; ARTIFICIAL INTELLIGENCE</text>
+<text x="600" y="229" fill="#aaa" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3">MULTI-AGENT SYSTEMS · RAG · FULL STACK ENGINEERING</text>
 </svg>
